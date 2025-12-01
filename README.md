@@ -125,7 +125,7 @@ curl http://localhost:3000/api/countries/japan
 
 ## 🔥 Error Handler (server)
 
-```json
+```bash
 module.exports = (err, req, res, next) => {
  res.status(err.status || 500).json({
     status: "error",
@@ -162,5 +162,6 @@ Dilarang menjual atau mendistribusikan ulang tanpa izin.
 © 2025 — 230104040213. Semua hak dilindungi.
 ```
 ---
+
 
 
